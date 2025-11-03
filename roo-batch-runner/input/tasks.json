@@ -1,0 +1,12 @@
+[
+  {
+    "id": "refactor-001",
+    "prompt": "Refactor the 'User' class in src/models/user.ts to use TypeScript interfaces.",
+    "mode": "Code"
+  },
+  {
+    "id": "refactor-002",
+    "prompt": "Add basic input validation to the 'login' function in src/api/auth.ts and commit the change.",
+    "mode": "Code"
+  }
+]
